@@ -12,6 +12,7 @@ class DemoService {
 ```
 
 ## Map return type
+Note: for `key` only simple types are supported (String, Integer etc).
 
 ```java
 @Service
