@@ -5,7 +5,7 @@
 class DemoService {
 
   @OfflineMode(key = "'collection_list'", elementClass = TestRecord.class)
-  public List<TestRecord> dtoCallWithListResponse() {
+  public List<TestRecord> call() {
     return List.of(new TestRecord());
   }
 }
@@ -19,7 +19,7 @@ Note: for `key` only simple types are supported (String, Integer etc).
 class DemoService {
 
  @OfflineMode(key = "'collection_map'", elementClass = TestRecord.class, keyClass = String.class)
-  public Map<String, TestRecord> dtoCallWithMapResponse() {
+  public Map<String, TestRecord> call() {
     return Map.of("key", new TestRecord());
   }
 }
@@ -31,7 +31,7 @@ class DemoService {
 class DemoService {
 
   @OfflineMode(key = "'collection_array'", elementClass = TestRecord.class)
-  public TestRecord[] dtoCallWithArrayResponse() {
+  public TestRecord[] call() {
     return new TestRecord[] {new TestRecord()};
   }
 }
