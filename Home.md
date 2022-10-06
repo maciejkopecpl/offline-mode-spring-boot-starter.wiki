@@ -1,3 +1,11 @@
+# Configuration
+## Path
+For `offline-mode.path`, you can use either:
+* an absolute path, `file:C:/offline`,
+* a relative path, `file:offline`,
+* a classpath pseudo-URL, which is useful if you want to run the application JAR. Just put a file under a resource folder, `classpath:offline`.
+
+# Examples
 ## Collection return type
 
 ```java
